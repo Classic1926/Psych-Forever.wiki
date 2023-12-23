@@ -1,9 +1,11 @@
+**[Go to this page for updated flixel](https://github.com/ClassicBoost/Forever-Engine-Plus/wiki/Read-if-can't-compile)**
+
 **[Haxe: 4.2.5](https://haxe.org/download/version/4.2.5/)**
 # Versions
-`flixel 4.10.0` _(or 5.2.2)_<br>
+`flixel 4.10.0`<br>
 `lime 7.9.0`<br>
-`flixel-addons 3.0.2`<br>
-`flixel-ui 2.5.0`<br>
+`flixel-addons 2.11.0`<br>
+`flixel-ui 2.4.0`<br>
 `flixel-tools 1.5.1`<br>
 `hxCodec 2.5.1`<br>
 `openfl 9.1.0`<br>
@@ -11,9 +13,9 @@
 # Install
 `haxelib install lime 7.9.0`<br>
 `haxelib install openfl 9.1.0`<br>
-`haxelib install flixel 4.10.0` _(or 5.2.2)_<br>
-`haxelib install flixel-addons 3.0.2`<br>
-`haxelib install flixel-ui 2.5.0`<br>
+`haxelib install flixel 4.10.0`<br>
+`haxelib install flixel-addons 2.11.0`<br>
+`haxelib install flixel-ui 2.4.0`<br>
 `haxelib install hxCodec 2.5.1`<br>
 `haxelib install flixel-tools 1.5.1`<br>
 
@@ -29,9 +31,9 @@
 # Set
 `haxelib set lime 7.9.0`<br>
 `haxelib set openfl 9.1.0`<br>
-`haxelib set flixel 4.10.0` _(or 5.2.2)_<br>
-`haxelib set flixel-addons 3.0.2`<br>
-`haxelib set flixel-ui 2.5.0`<br>
+`haxelib set flixel 4.10.0`<br>
+`haxelib set flixel-addons 2.11.0`<br>
+`haxelib set flixel-ui 2.4.0`<br>
 `haxelib set hxCodec 2.5.1`<br>
 `haxelib set flixel-tools 1.5.1`<br>
 `Haxe: 4.2.5`<br>
