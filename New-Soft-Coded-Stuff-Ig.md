@@ -1,10 +1,12 @@
 Present in v0.3.1
 
-# Menu Options (images/menus/MenuOptions.json)
+# Menu Options
+**images/menus/MenuOptions.json**
 Setting the variables to false will hide the menu option (e.g. if you set awards to false it will hide awards in the menu)
 
 # Icon Steps
-In the character json file you will find this
+**characters/[CHARACTER].json**
+In the character json file (such as bf) you will find this
 `"iconSteps": [
 	0,
 	1,
