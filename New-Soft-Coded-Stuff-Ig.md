@@ -9,5 +9,5 @@ In the character json file you will find this
 	0,
 	1,
 	0
-],`
+],`<br>
 First step is Idle<br>Second step is Losing<br>Third step is Winning
