@@ -5,9 +5,9 @@ Setting the variables to false will hide the menu option (e.g. if you set awards
 
 # Icon Steps
 In the character json file you will find this
-`"iconSteps": [<br>
-	0,<br>
-	1,<br>
-	0<br>
+`"iconSteps": [
+	0,
+	1,
+	0
 ],`
 First step is Idle<br>Second step is Losing<br>Third step is Winning
