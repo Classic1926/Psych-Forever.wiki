@@ -1,4 +1,4 @@
-Present in v0.3.1
+Present in v0.3.2
 
 # Menu Options
 **images/menus/MenuOptions.json**<br>
