@@ -2,7 +2,11 @@ Present in v0.3.1
 
 # Menu Options
 **images/menus/MenuOptions.json**<br>
-Setting the variables to false will hide the menu option (e.g. if you set awards to false it will hide awards in the menu)
+Setting the variables to false will hide the menu option (e.g. if you set awards to false it will hide awards in the menu)<br>Setting all of them to false would instead revert.
+
+You could also change the menu backgrounds in the menus folder as well.
+
+main font changes the font the game uses.
 
 # Icon Steps
 **characters/[CHARACTER].json**<br>
