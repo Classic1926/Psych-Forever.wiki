@@ -10,6 +10,15 @@
 `hxCodec 2.5.1`<br>
 `openfl 9.1.0`<br>
 <br>
+# First Install these first (If you don't have them already)
+`haxelib install hscript`<br>
+`haxelib install newgrounds`<br>
+`haxelib run flixel-tools setup`<br>
+`haxelib run lime setup flixel`<br>
+`haxelib git polymod https://github.com/larsiusprime/polymod.git`<br>
+`haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc`<br>
+`haxelib git flixel-addons https://github.com/HaxeFlixel/flixel-addons`<br>
+
 # Install
 `haxelib install lime 7.9.0`<br>
 `haxelib install openfl 9.1.0`<br>
@@ -18,15 +27,7 @@
 `haxelib install flixel-ui 2.4.0`<br>
 `haxelib install hxCodec 2.5.1`<br>
 `haxelib install flixel-tools 1.5.1`<br>
-
-# Other Installs (If you don't have them already)
-`haxelib install hscript`<br>
-`haxelib install newgrounds`<br>
-`haxelib run flixel-tools setup`<br>
-`haxelib run lime setup flixel`<br>
-`haxelib git polymod https://github.com/larsiusprime/polymod.git`<br>
-`haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc`<br>
-`haxelib git flixel-addons https://github.com/HaxeFlixel/flixel-addons`<br>
+`haxelib install hxcpp 4.2.1`<br>
 
 # Set
 `haxelib set lime 7.9.0`<br>
@@ -36,4 +37,4 @@
 `haxelib set flixel-ui 2.4.0`<br>
 `haxelib set hxCodec 2.5.1`<br>
 `haxelib set flixel-tools 1.5.1`<br>
-`Haxe: 4.2.5`<br>
+`haxelib set hxcpp 4.2.1`<br>
