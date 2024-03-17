@@ -1,6 +1,8 @@
 **[Go to this page for updated flixel](https://github.com/ClassicBoost/Forever-Engine-Plus/wiki/Read-if-can't-compile)**
 
 **[Haxe: 4.2.5](https://haxe.org/download/version/4.2.5/)**
+
+**[All info of building](https://github.com/KadeDev/Kade-Engine/blob/stable/docs/building.md)**
 # Versions
 `flixel 4.10.0`<br>
 `lime 7.9.0`<br>
