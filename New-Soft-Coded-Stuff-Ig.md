@@ -16,4 +16,5 @@ In the character json file (such as bf) you will find this<br>
 	1,
 	0
 ],`<br>
-First step is Idle<br>Second step is Losing<br>Third step is Winning
+First step is Idle<br>Second step is Losing<br>Third step is Winning<br>
+(ngl I kinda hate this system. It kind of adds one extra step to character creation.)
