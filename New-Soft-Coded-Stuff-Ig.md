@@ -8,7 +8,7 @@ You could also change the menu backgrounds in the menus folder as well.
 
 main font changes the font the game uses.
 
-# Icon Steps
+# Icon Steps (Removed)
 **characters/[CHARACTER].json**<br>
 In the character json file (such as bf) you will find this<br>
 `"iconSteps": [
